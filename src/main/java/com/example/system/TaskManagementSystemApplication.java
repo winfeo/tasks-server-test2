@@ -1,4 +1,4 @@
-package com.example.system.task_management;
+package com.example.system;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
